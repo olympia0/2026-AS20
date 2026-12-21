@@ -45,3 +45,7 @@ The script was successfully tested on both systems.
 ## Course
 
 Applied Script – Frans Schartaus Handelsinstitut
+
+## Screenshot
+
+![SKärmddump](dump.png)

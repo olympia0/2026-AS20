@@ -61,11 +61,6 @@ echo ""
 
 echo -e "${SUBHEADING}Operating system:${RESET}"
 
-echo -e "${SUBHEADING}System uptime:${RESET}"
-uptime
-echo ""
-
-
 if [ -r /etc/os-release ]; then
     grep "PRETTY_NAME" /etc/os-release
 elif [ -r /etc/lsb-release ]; then
@@ -75,6 +70,11 @@ else
 fi
 
 echo ""
+
+echo -e "${SUBHEADING}System uptime:${RESET}"
+uptime
+echo ""
+
 
 
 # 3. HARDWARE INFORMATION
